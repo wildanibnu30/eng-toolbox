@@ -1,0 +1,128 @@
+{
+  "basicSizes": [
+    { "min": 0, "max": 3, "tolerance": "A1" },
+    { "min": 3, "max": 6, "tolerance": "A2" },
+    { "min": 6, "max": 10, "tolerance": "A3" },
+    { "min": 10, "max": 18, "tolerance": "A4" },
+    { "min": 18, "max": 30, "tolerance": "A5" },
+    { "min": 30, "max": 50, "tolerance": "A6" },
+    { "min": 50, "max": 80, "tolerance": "A7" },
+    { "min": 80, "max": 120, "tolerance": "A8" },
+    { "min": 120, "max": 180, "tolerance": "A9" },
+    { "min": 180, "max": 250, "tolerance": "A10" },
+    { "min": 250, "max": 315, "tolerance": "A11" },
+    { "min": 315, "max": 400, "tolerance": "A12" },
+    { "min": 400, "max": 500, "tolerance": "A13" }
+  ],
+  "holeBasis": {
+    "H7": {
+      "A1": { "upper": 0.010, "lower": 0.000 },
+      "A2": { "upper": 0.012, "lower": 0.000 },
+      "A3": { "upper": 0.015, "lower": 0.000 },
+      "A4": { "upper": 0.018, "lower": 0.000 },
+      "A5": { "upper": 0.021, "lower": 0.000 },
+      "A6": { "upper": 0.025, "lower": 0.000 },
+      "A7": { "upper": 0.030, "lower": 0.000 },
+      "A8": { "upper": 0.035, "lower": 0.000 },
+      "A9": { "upper": 0.040, "lower": 0.000 },
+      "A10": { "upper": 0.046, "lower": 0.000 },
+      "A11": { "upper": 0.052, "lower": 0.000 },
+      "A12": { "upper": 0.057, "lower": 0.000 },
+      "A13": { "upper": 0.063, "lower": 0.000 }
+    },
+    "H8": {
+      "A1": { "upper": 0.014, "lower": 0.000 },
+      "A2": { "upper": 0.018, "lower": 0.000 },
+      "A3": { "upper": 0.022, "lower": 0.000 },
+      "A4": { "upper": 0.027, "lower": 0.000 },
+      "A5": { "upper": 0.033, "lower": 0.000 },
+      "A6": { "upper": 0.039, "lower": 0.000 },
+      "A7": { "upper": 0.046, "lower": 0.000 },
+      "A8": { "upper": 0.054, "lower": 0.000 },
+      "A9": { "upper": 0.063, "lower": 0.000 },
+      "A10": { "upper": 0.072, "lower": 0.000 },
+      "A11": { "upper": 0.081, "lower": 0.000 },
+      "A12": { "upper": 0.089, "lower": 0.000 },
+      "A13": { "upper": 0.097, "lower": 0.000 }
+    },
+    "H9": {
+      "A1": { "upper": 0.025, "lower": 0.000 },
+      "A2": { "upper": 0.030, "lower": 0.000 },
+      "A3": { "upper": 0.036, "lower": 0.000 },
+      "A4": { "upper": 0.043, "lower": 0.000 },
+      "A5": { "upper": 0.052, "lower": 0.000 },
+      "A6": { "upper": 0.062, "lower": 0.000 },
+      "A7": { "upper": 0.074, "lower": 0.000 },
+      "A8": { "upper": 0.087, "lower": 0.000 },
+      "A9": { "upper": 0.100, "lower": 0.000 },
+      "A10": { "upper": 0.115, "lower": 0.000 },
+      "A11": { "upper": 0.130, "lower": 0.000 },
+      "A12": { "upper": 0.140, "lower": 0.000 },
+      "A13": { "upper": 0.155, "lower": 0.000 }
+    }
+  },
+  "shaftBasis": {
+    "g6": {
+      "A1": { "upper": -0.002, "lower": -0.008 },
+      "A2": { "upper": -0.004, "lower": -0.012 },
+      "A3": { "upper": -0.005, "lower": -0.014 },
+      "A4": { "upper": -0.006, "lower": -0.016 },
+      "A5": { "upper": -0.007, "lower": -0.020 },
+      "A6": { "upper": -0.009, "lower": -0.025 },
+      "A7": { "upper": -0.010, "lower": -0.029 },
+      "A8": { "upper": -0.012, "lower": -0.034 },
+      "A9": { "upper": -0.014, "lower": -0.039 },
+      "A10": { "upper": -0.015, "lower": -0.043 },
+      "A11": { "upper": -0.017, "lower": -0.048 },
+      "A12": { "upper": -0.018, "lower": -0.050 },
+      "A13": { "upper": -0.020, "lower": -0.055 }
+    },
+    "f7": {
+      "A1": { "upper": -0.006, "lower": -0.016 },
+      "A2": { "upper": -0.010, "lower": -0.022 },
+      "A3": { "upper": -0.013, "lower": -0.028 },
+      "A4": { "upper": -0.016, "lower": -0.034 },
+      "A5": { "upper": -0.020, "lower": -0.041 },
+      "A6": { "upper": -0.025, "lower": -0.050 },
+      "A7": { "upper": -0.030, "lower": -0.060 },
+      "A8": { "upper": -0.036, "lower": -0.071 },
+      "A9": { "upper": -0.043, "lower": -0.083 },
+      "A10": { "upper": -0.050, "lower": -0.096 },
+      "A11": { "upper": -0.056, "lower": -0.108 },
+      "A12": { "upper": -0.062, "lower": -0.119 },
+      "A13": { "upper": -0.068, "lower": -0.131 }
+    },
+    "d9": {
+      "A1": { "upper": -0.020, "lower": -0.045 },
+      "A2": { "upper": -0.030, "lower": -0.060 },
+      "A3": { "upper": -0.040, "lower": -0.076 },
+      "A4": { "upper": -0.050, "lower": -0.093 },
+      "A5": { "upper": -0.065, "lower": -0.117 },
+      "A6": { "upper": -0.080, "lower": -0.142 },
+      "A7": { "upper": -0.100, "lower": -0.174 },
+      "A8": { "upper": -0.120, "lower": -0.207 },
+      "A9": { "upper": -0.145, "lower": -0.245 },
+      "A10": { "upper": -0.170, "lower": -0.285 },
+      "A11": { "upper": -0.190, "lower": -0.320 },
+      "A12": { "upper": -0.210, "lower": -0.350 },
+      "A13": { "upper": -0.230, "lower": -0.385 }
+    },
+    "h6": {
+      "A1": { "upper": 0.000, "lower": -0.006 },
+      "A2": { "upper": 0.000, "lower": -0.008 },
+      "A3": { "upper": 0.000, "lower": -0.009 },
+      "A4": { "upper": 0.000, "lower": -0.011 },
+      "A5": { "upper": 0.000, "lower": -0.013 },
+      "A6": { "upper": 0.000, "lower": -0.016 },
+      "A7": { "upper": 0.000, "lower": -0.019 },
+      "A8": { "upper": 0.000, "lower": -0.022 },
+      "A9": { "upper": 0.000, "lower": -0.025 },
+      "A10": { "upper": 0.000, "lower": -0.029 },
+      "A11": { "upper": 0.000, "lower": -0.032 },
+      "A12": { "upper": 0.000, "lower": -0.035 },
+      "A13": { "upper": 0.000, "lower": -0.039 }
+    }
+  }
+}
+
+

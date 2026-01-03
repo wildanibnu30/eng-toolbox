@@ -1,0 +1,56 @@
+{
+  "materials": [
+    {
+      "name": "Steel (Carbon)",
+      "density": 7850,
+      "unit": "kg/m³"
+    },
+    {
+      "name": "Stainless Steel 304",
+      "density": 8000,
+      "unit": "kg/m³"
+    },
+    {
+      "name": "Stainless Steel 316",
+      "density": 8000,
+      "unit": "kg/m³"
+    },
+    {
+      "name": "Aluminum 6061",
+      "density": 2700,
+      "unit": "kg/m³"
+    },
+    {
+      "name": "Aluminum 7075",
+      "density": 2810,
+      "unit": "kg/m³"
+    },
+    {
+      "name": "Brass",
+      "density": 8500,
+      "unit": "kg/m³"
+    },
+    {
+      "name": "Copper",
+      "density": 8960,
+      "unit": "kg/m³"
+    },
+    {
+      "name": "Titanium",
+      "density": 4500,
+      "unit": "kg/m³"
+    },
+    {
+      "name": "Cast Iron",
+      "density": 7200,
+      "unit": "kg/m³"
+    },
+    {
+      "name": "Bronze",
+      "density": 8800,
+      "unit": "kg/m³"
+    }
+  ]
+}
+
+
